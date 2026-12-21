@@ -2,7 +2,7 @@
 
 
 
-live link : https://monikavermaa.netlify.app/
+
 
 # Monika Verma · Portfolio
 
