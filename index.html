@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Security: only files from this site are allowed to load or run. -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; frame-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <title>Monika Verma · Developer</title>
+    <meta name="description" content="Monika Verma, computer science student at SKIT Jaipur. Web development, backend, design and the things I'm building.">
+    <meta name="theme-color" content="#0b0909">
+    <link rel="icon" href="images/main.jpg">
+    <link rel="preload" href="vendor/fonts/poppins-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="vendor/fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="vendor/fontawesome/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div id="top-sentinel" aria-hidden="true"></div>
+<!-- Plane that flies down the page as you scroll -->
+<div class="sky" id="sky" aria-hidden="true">
+    <svg class="sky-svg">
+        <path class="sky-route" id="sky-route"/>
+        <path class="sky-trail" id="sky-trail"/>
+        <path class="sky-contrail" id="sky-contrail"/>
+    </svg>
+    <div class="sky-plane" id="sky-plane">
+        <div class="jet" id="sky-jet">
+            <svg viewBox="0 0 64 64" width="56" height="56">
+                <ellipse class="jet-shadow" cx="35" cy="37" rx="20" ry="6"/>
+                <path class="jet-wing" d="M30 27 L14 8 Q12 6 15 6 L22 6 L40 27 Z"/>
+                <path class="jet-wing" d="M30 37 L14 56 Q12 58 15 58 L22 58 L40 37 Z"/>
+                <path class="jet-tail" d="M9 30 L3 21 L7 21 L15 30 Z M9 34 L3 43 L7 43 L15 34 Z"/>
+                <path class="jet-body" d="M6 32 Q6 28.5 12 28.5 L50 28.5 Q60 28.5 62 32 Q60 35.5 50 35.5 L12 35.5 Q6 35.5 6 32 Z"/>
+                <path class="jet-stripe" d="M14 31 L48 31 L48 33 L14 33 Z"/>
+                <path class="jet-glass" d="M52 30 Q58 30.5 59.5 32 Q58 33.5 52 34 Z"/>
+                <circle class="jet-light jet-light-l" cx="15" cy="7" r="1.6"/>
+                <circle class="jet-light jet-light-r" cx="15" cy="57" r="1.6"/>
+                <circle class="jet-engine" cx="5.5" cy="32" r="2.2"/>
+            </svg>
+        </div>
+        <span class="jet-alt" id="sky-alt" aria-hidden="true">ALT 0 ft</span>
+    </div>
+</div>
+
+<header class="site-header" id="site-header">
+    <a href="#home" class="logo">Monika<span>.</span></a>
+
+    <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+    </button>
+    <nav id="site-nav" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#moments">Moments</a>
+        <a href="#journey">Story</a>
+        <a href="#projects">Projects</a>
+        <a href="#designs">Designs</a>
+        <a href="#photography">Photos</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+    </nav>
+</header>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="home">
+    <div class="container hero-grid">
+        <div class="hero-copy">
+            <p class="hero-meta">B.Tech CSE (DS) · SKIT, Jaipur</p>
+            <h1>Hi, I'm <em>Monika</em> Verma.</h1>
+            <p class="hero-role">
+                <span class="sr-only">Developer who loves to build, frontend developer, backend enthusiast, creative problem solver, exploring AI and machine learning.</span>
+                <span aria-hidden="true">I'm a <span class="role" id="role">developer who loves to build</span><span class="caret"></span></span>
+            </p>
+            <p class="hero-intro">I study computer science and spend most of my free time building things for the web, from the layout down to the server. I also design posters and edit videos, so I tend to care a lot about how things look.</p>
+            <div class="hero-actions">
+                <a href="#projects" class="btn btn-solid">See my projects</a>
+                <a href="#contact" class="btn btn-ghost">Get in touch</a>
+            </div>
+            <ul class="social" aria-label="Social links">
+                <li><a href="https://www.linkedin.com/in/monika-verma-5174b7407" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a></li>
+                <li><a href="https://github.com/monikaavermaa" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a></li>
+                <li><a href="https://www.instagram.com/moniieekaa/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a></li>
+            </ul>
+        </div>
+
+        <!-- PHOTO: images/main.jpg (square, about 600x600) -->
+        <div class="hero-photo">
+            <img src="images/main.jpg" alt="Monika Verma" width="560" height="560" fetchpriority="high" decoding="async">
+        </div>
+    </div>
+</section>
+
+<!-- ============ ABOUT (poster style) ============
+     The illustration is images/about-girl.png (transparent PNG).
+     Swap it for any cut-out photo with a transparent background. -->
+<section class="section about" id="about">
+    <div class="container about-grid">
+        <div class="about-copy reveal">
+            <p class="eyebrow">About me</p>
+            <h2>A developer who <em>designs</em>, and a designer who <em>ships</em>.</h2>
+            <p>I'm a B.Tech CSE student at SKIT Jaipur. Some days I'm writing backend routes, other days I'm lining up type on a fest poster. I like the part where both meet: things that work well <em>and</em> look right.</p>
+            <p class="about-note">I like understanding how things work, then building things that make them work better.Currently exploring the intersection of software, AI, and quantitative finance.Always learning, occasionally overthinking, but never done building.</p>
+
+            <ol class="milestones">
+                <li class="reveal">
+                    <span class="ms-year">2025</span>
+                    <div><h3>Joined SKIT, Jaipur</h3><p>Started B.Tech CSE in August 2025.</p></div>
+                </li>
+                <li class="reveal">
+                    <span class="ms-year">2026</span>
+                    <div><h3>Core Team, IEEE IGNITE</h3><p>Part of the core team behind IEEE IGNITE.</p></div>
+                </li>
+                <li class="reveal">
+                    <span class="ms-year">Oct '26</span>
+                    <div><h3>Best Content Creator-IIC</h3><p>Awarded for my design and video work.</p></div>
+                </li>
+            </ol>
+        </div>
+
+        <figure class="poster reveal" id="about-poster" aria-label="Monika Verma, creative developer and designer">
+            <span class="poster-logo">Monika<span>.</span><small>Design &amp; Code</small></span>
+            <div class="poster-rings" data-depth="8" aria-hidden="true"><i></i><i></i><i></i></div>
+            <div class="poster-sun" data-depth="14" aria-hidden="true"></div>
+            <img class="poster-girl" data-depth="24" src="images/about-girl.png" alt="Illustration of Monika" width="553" height="1000" loading="lazy" decoding="async">
+            <div class="poster-name" data-depth="6">
+                <strong>Monika<br>Verma</strong>
+                <span>Creative Developer &amp; Designer</span>
+            </div>
+            <svg class="poster-arrow" viewBox="0 0 120 120" aria-hidden="true"><path d="M8 10 C 20 70, 60 100, 108 96"/><path d="M96 86 L108 96 L95 106"/></svg>
+            <span class="poster-stamp" aria-hidden="true">SKIT '25 · IEEE '26 · BCC '26</span>
+        </figure>
+    </div>
+</section>
+
+<!-- ============ WHAT I WORK ON ============ -->
+<section class="section" id="work">
+    <div class="container">
+        <header class="section-head">
+            <p class="eyebrow">What I work on</p>
+            <h2>Code, mostly. Design, often.</h2>
+        </header>
+
+        <div class="work-grid">
+            <article class="work-item reveal">
+                <i class="fa-solid fa-laptop-code" aria-hidden="true"></i>
+                <h3>Web development</h3>
+                <p>Responsive sites in HTML, CSS and JavaScript, and more and more React with TypeScript.</p>
+                <ul class="tags"><li>React</li><li>TypeScript</li><li>Responsive UI</li></ul>
+            </article>
+            <article class="work-item reveal">
+                <i class="fa-solid fa-server" aria-hidden="true"></i>
+                <h3>Backend &amp; APIs</h3>
+                <p>Routes, REST APIs and server logic that connect a frontend to real data.</p>
+                <ul class="tags"><li>Node.js</li><li>Express</li><li>Java</li></ul>
+            </article>
+            <article class="work-item reveal">
+                <i class="fa-solid fa-database" aria-hidden="true"></i>
+                <h3>Databases</h3>
+                <p>Storing and querying app data with both SQL and document databases.</p>
+                <ul class="tags"><li>MySQL</li><li>MongoDB</li></ul>
+            </article>
+            <article class="work-item reveal">
+                <i class="fa-solid fa-brain" aria-hidden="true"></i>
+                <h3>AI &amp; ML</h3>
+                <p>Learning Python for data work and machine learning, one small experiment at a time.</p>
+                <ul class="tags"><li>Python</li><li>Data science</li></ul>
+            </article>
+            <article class="work-item reveal">
+                <i class="fa-solid fa-code-branch" aria-hidden="true"></i>
+                <h3>Problem solving</h3>
+                <p>Data structures and algorithms practice, mostly in C++ and Java, with a bit of Rust.</p>
+                <ul class="tags"><li>C++</li><li>DSA</li><li>Rust</li></ul>
+            </article>
+            <article class="work-item reveal">
+                <i class="fa-solid fa-pen-ruler" aria-hidden="true"></i>
+                <h3>UI &amp; design</h3>
+                <p>Spacing, type and small interactions. Tailwind or Bootstrap when I need to move fast.</p>
+                <ul class="tags"><li>CSS</li><li>Tailwind</li><li>Bootstrap</li></ul>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- ============ SKILLS (glowing arc) ============
+     To add a skill: copy one <li class="arc-tile">, change data-c (glow colour),
+     data-name and the icon. Positions are worked out by script.js. -->
+<section class="section skills-glow" id="skills">
+    <div class="container">
+        <div class="arc" id="skill-arc">
+            <ul class="arc-list">
+                <li class="arc-tile keep" tabindex="0" data-c="#00599C" data-name="C++" aria-label="C++"><img src="images/icons/cplusplus.svg" alt="" width="34" height="34"></li>
+                <li class="arc-tile" tabindex="0" data-c="#E76F00" data-name="Java" aria-label="Java"><img src="images/icons/java.svg" alt="" width="34" height="34"></li>
+                <li class="arc-tile" tabindex="0" data-c="#3776AB" data-name="Python" aria-label="Python"><img src="images/icons/python.svg" alt="" width="34" height="34"></li>
+                <li class="arc-tile keep" tabindex="0" data-c="#E3B505" data-name="JavaScript" aria-label="JavaScript"><img src="images/icons/javascript.svg" alt="" width="34" height="34"></li>
+                <li class="arc-tile keep" tabindex="0" data-c="#3178C6" data-name="TypeScript" aria-label="TypeScript"><img src="images/icons/typescript.svg" alt="" width="34" height="34"></li>
+                <li class="arc-tile" tabindex="0" data-c="#CE422B" data-name="Rust" aria-label="Rust"><img src="images/icons/rust.svg" alt="" width="34" height="34"></li>
+                <li class="arc-tile keep" tabindex="0" data-c="#E34F26" data-name="HTML" aria-label="HTML"><img src="images/icons/html5.svg" alt="" width="34" height="34"></li>
+                <li class="arc-tile keep" tabindex="0" data-c="#1572B6" data-name="CSS" aria-label="CSS"><img src="images/icons/css3.svg" alt="" width="34" height="34"></li>
+                <li class="arc-tile" tabindex="0" data-c="#2BB5D8" data-name="React" aria-label="React"><img src="images/icons/react.svg" alt="" width="34" height="34"></li>
+                <li class="arc-tile" tabindex="0" data-c="#06B6D4" data-name="Tailwind" aria-label="Tailwind"><img src="images/icons/tailwindcss.svg" alt="" width="34" height="34"></li>
+                <li class="arc-tile keep" tabindex="0" data-c="#7952B3" data-name="Bootstrap" aria-label="Bootstrap"><img src="images/icons/bootstrap.svg" alt="" width="34" height="34"></li>
+                <li class="arc-tile keep" tabindex="0" data-c="#5FA04E" data-name="Node.js" aria-label="Node.js"><img src="images/icons/nodejs.svg" alt="" width="34" height="34"></li>
+                <li class="arc-tile" tabindex="0" data-c="#8A8A8A" data-name="Express" aria-label="Express"><img src="images/icons/express.svg" alt="" width="34" height="34"></li>
+                <li class="arc-tile" tabindex="0" data-c="#4479A1" data-name="MySQL" aria-label="MySQL"><img src="images/icons/mysql.svg" alt="" width="34" height="34"></li>
+                <li class="arc-tile" tabindex="0" data-c="#47A248" data-name="MongoDB" aria-label="MongoDB"><img src="images/icons/mongodb.svg" alt="" width="34" height="34"></li>
+                <li class="arc-tile" tabindex="0" data-c="#F05032" data-name="Git" aria-label="Git"><img src="images/icons/git.svg" alt="" width="34" height="34"></li>
+                <li class="arc-tile" tabindex="0" data-c="#A855F7" data-name="AI / ML" aria-label="AI / ML"><i class="fa-solid fa-brain" aria-hidden="true"></i></li>
+            </ul>
+            <div class="arc-center">
+                <p class="eyebrow">Toolbox</p>
+                <h2>Things I build with</h2>
+                <p class="arc-desc" id="arc-desc">Languages, frameworks and tools I use every week. Hover one to see its name.</p>
+                <a href="#projects" class="arc-btn">See them in use</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ EDUCATION ============ -->
+<section class="section" id="education">
+    <div class="container">
+        <header class="section-head">
+            <p class="eyebrow">Education</p>
+            <h2>Where I'm studying</h2>
+        </header>
+
+        <div class="edu-grid">
+            <article class="edu-card edu-current reveal">
+                <div class="edu-top">
+                    <span class="edu-period">2025 – present</span>
+                    <span class="badge"><span class="dot"></span>Current</span>
+                </div>
+                <h3>B.Tech, Computer Science (DS)</h3>
+                <p class="edu-school">Swami Keshvanand Institute of Technology, Management &amp; Gramothan, Jaipur</p>
+                <dl class="stats">
+                    <div><dt>Sem 1 GPA</dt><dd>8.88</dd></div>
+                    <div><dt>Sem 2 GPA</dt><dd>8.50</dd></div>
+                    <div><dt>Year 1 CGPA</dt><dd>8.70</dd></div>
+                    <div><dt>Sem 3 GPA</dt><dd>—</dd></div>
+                </dl>
+            </article>
+
+            <article class="edu-card reveal">
+                <div class="edu-top">
+                    <span class="edu-period">2023</span>
+                    <span class="badge badge-muted">Completed</span>
+                </div>
+                <h3>Senior Secondary (CBSE)</h3>
+                <p class="edu-school">Sophia Girls' Sr. Sec. School</p>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- ============ MOMENTS (photo carousel) ============
+     PHOTOS: drop these files into images/moments/ with exactly these names.
+     Until a file exists, a placeholder is shown automatically.
+       01-best-content-creator.jpg
+       02-tech-fest.jpg
+       03-design-work.jpg
+     Landscape works best (about 1200x800). To add another slide,
+     copy one <article class="slide"> block and change the file name. -->
+<section class="section section-alt" id="moments">
+    <div class="container">
+        <header class="section-head">
+            <p class="eyebrow">Moments</p>
+            <h2>A few things worth remembering</h2>
+        </header>
+
+        <div class="carousel" id="moments-carousel" aria-roledescription="carousel" aria-label="Photo moments">
+            <div class="carousel-track">
+                <article class="slide is-active" aria-roledescription="slide" aria-label="1 of 3">
+                    <div class="photo-slot">
+                        <img class="slot-img" src="images/moments/01-best-content-creator.jpeg" alt="Receiving the Best Content Creator recognition" loading="lazy" decoding="async">
+                        <div class="slot-empty"><i class="fa-solid fa-award" aria-hidden="true"></i><span>Photo coming soon</span></div>
+                    </div>
+                    <div class="slide-caption">
+                        <p class="slide-tag">Recognition</p>
+                        <h3>Best Content Creator</h3>
+                        <p>Recognised for my graphic design and video editing work.</p>
+                    </div>
+                </article>
+                <article class="slide" aria-roledescription="slide" aria-label="2 of 3">
+                    <div class="photo-slot">
+                        <img class="slot-img" src="images/moments/02-tech-fest.jpeg" alt="The tech fest core team" loading="lazy" decoding="async">
+                        <div class="slot-empty"><i class="fa-solid fa-people-group" aria-hidden="true"></i><span>Photo coming soon</span></div>
+                    </div>
+                    <div class="slide-caption">
+                        <p class="slide-tag">Campus</p>
+                        <h3>Our first tech fest</h3>
+                        <p>I was Design Head and part of the core team that organised the college's very first tech fest.</p>
+                    </div>
+                </article>
+                <article class="slide" aria-roledescription="slide" aria-label="3 of 3">
+                    <div class="photo-slot">
+                        <img class="slot-img" src="images/moments/03-design-work.png" alt="Some of my design and editing work" loading="lazy" decoding="async">
+                        <div class="slot-empty"><i class="fa-solid fa-palette" aria-hidden="true"></i><span>Photo coming soon</span></div>
+                    </div>
+                    <div class="slide-caption">
+                        <p class="slide-tag">Creative work</p>
+                        <h3>Design &amp; editing</h3>
+                        <p>Posters, edits and the behind-the-scenes bits of the creative side of my work.</p>
+                    </div>
+                </article>
+            </div>
+
+            <div class="carousel-controls">
+                <span class="carousel-count"><b id="moment-current">1</b> / <span id="moment-total">3</span></span>
+                <div class="carousel-buttons">
+                    <button type="button" id="moment-prev" aria-label="Previous photo"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i></button>
+                    <button type="button" id="moment-next" aria-label="Next photo"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ STORY (scroll timeline) ============
+     Edit the steps below: data-year = big number, data-tag = small label.
+     Add or remove <li> blocks freely, the dial adjusts itself. -->
+<section class="story" id="journey" aria-labelledby="story-h">
+    <div class="story-sticky">
+        <div class="story-ring" id="story-ring" aria-hidden="true"><div class="ring-band"></div><div class="ring-labels" id="ring-labels"></div></div>
+        <span class="story-line" aria-hidden="true"></span>
+        <span class="story-marker" aria-hidden="true"><i class="fa-solid fa-plane-up"></i></span>
+
+        <div class="story-count" aria-hidden="true"><span id="story-cur">01</span><i></i><span id="story-total">09</span></div>
+        <div class="story-head">
+            <h2 id="story-h">My Story</h2>
+            <p id="story-tag">Class 9</p>
+        </div>
+        <div class="story-year" id="story-year" aria-hidden="true">2020</div>
+        <div class="story-copy" aria-hidden="true">
+            <h3 id="story-title"></h3>
+            <p id="story-text"></p>
+        </div>
+        <p class="story-hint" aria-hidden="true">Scroll <i class="fa-solid fa-arrow-down"></i></p>
+    </div>
+    <ol class="story-steps sr-only" id="story-steps">
+<!-- Replace the [bracketed] text with your own story. -->
+            <li data-year="2020" data-tag="Class 9 &amp; before">
+                <h3>Little Dr. Monika</h3>
+                <p>I wanted to become a doctor as a child, a dream that came from admiration and the desire to help people. Back then, it felt like my entire future, until life introduced me to new dreams and possibilities.</p>
+            </li>
+            <li data-year="2021" data-tag="Class 10">
+                <h3>The sky calls</h3>
+                <p>My love for travelling slowly grew into a dream of becoming a pilot. The thought of exploring the world, seeing places from above, and living a life beyond borders felt magical. For a while, the sky was where I imagined my future.</p>
+            </li>
+            <li data-year="2022" data-tag="Class 11">
+                <h3>Life changing course</h3>
+                <p>Class 11 brought a shift I didn't exactly choose for myself. With PCM as my path, engineering became the direction I had to take, even though it wasn't the dream I once imagined.</p>
+            </li>
+            <li data-year="2023" data-tag="Class 12">
+                <h3>Engineering it is</h3>
+                <p>By Class 12, BITS Pilani had become a dream of its own. But between boards and my own carelessness, I never even sat for the entrance exam. Sometimes, the hardest part isn't ending up somewhere you never dreamed of, but missing the chance to choose where you wanted to be.</p>
+            </li>
+            <li data-year="2024" data-tag="Drop year">
+                <h3>The year I took back</h3>
+                <p>I studied hard for a year to escape the very college I eventually ended up in. And somehow, life brought me right back to the beginning. I struggled to keep up, faced back-to-back failures, and found it harder to accept failing than to actually face the exams. The shame, the disappointment, and the days when even getting through felt difficult changed something in me. Yet, my drop year wasn't a waste. It gave me people who left lasting lessons and taught me things no classroom ever could. Somewhere between the dreams that didn't work out and the failures I couldn't accept, I began learning how to face myself, rebuild, and grow.</p>
+            </li>
+            <li data-year="2025" data-tag="August">
+                <h3>Landing at SKIT</h3>
+                <p>I took a drop year to escape the college I never wanted, only to end up in one next to an airport. The girl who once dreamed of flying planes ended up studying engineering beside a runway, watching other people's takeoffs while figuring out her own direction. Life really does have a twisted sense of humour. But that year taught me resilience, patience, and how to keep moving even when life refuses to follow my plans.</p>
+            </li>
+            <li data-year="2025" data-tag="Semester 1">
+                <h3>First semester</h3>
+                <p>New people, an 8.88 GPA, and a head full of regrets. I found people like me, hated this place a little more every day, and watched planes fly overhead, a cruel reminder of the sky I once dreamed of. But somewhere in all that chaos, I found coding. Python from Class 11 led me to C and C++, and perhaps, amidst everything I wished had gone differently, I found something that felt right.</p>
+            </li>
+            <li data-year="2026" data-tag="Semester 2">
+                <h3>Finding my people</h3>
+                <p>Semester 2 brought crazy friends, one of whom pushed me into a Designfinity competition after seeing my designs. I hesitated, convinced I'd forgotten the art. Turns out, I hadn't. I won first place, the only first-year in the room. Sometimes, you don't lose your old self; you just need someone to remind you where to look.</p>
+            </li>
+            <li data-year="2026" data-tag="Semester 3">
+                <h3>Done and dusted</h3>
+                <p>Semester 3 was beautiful chaos. AI/ML, web dev, Java, a dozen unfinished pursuits. Then came IEEE Ignite, crazy seniors, hackathons, and a room full of people I never imagined working with. The only second-year in the core team, a hackathon host, and eventually, Ignite's Design Head. Somewhere between all the chaos, I found my way back to designing, and a little more of myself.</p>
+            </li>
+    </ol>
+</section>
+
+<!-- ============ PROJECTS ============
+     SCREENSHOTS: put these in images/projects/ (they appear automatically):
+       keysprint.jpg   stackup.jpg
+     About 1200x750 (16:10) looks best.
+     To link a project, replace href="#" with the URL and remove the hidden attribute. -->
+<section class="section section-alt" id="projects">
+    <div class="container">
+        <header class="section-head head-row">
+            <div>
+                <p class="eyebrow">Projects</p>
+                <h2>Things I've built</h2>
+            </div>
+            <p class="head-side">Small products I designed and coded end to end, from the first sketch to the last bug fix.</p>
+        </header>
+
+        <div class="project-list">
+            <article class="pcard reveal">
+                <div class="photo-slot pcard-shot">
+                    <img class="slot-img" src="images/projects/keysprint.png" alt="KeySprint screenshot" loading="lazy" decoding="async">
+                    <div class="slot-empty"><i class="fa-solid fa-keyboard" aria-hidden="true"></i><span>KeySprint</span></div>
+                    <span class="pcard-no" aria-hidden="true">01</span>
+                </div>
+                <div class="pcard-body">
+                    <div class="pcard-meta"><span>Web app</span><span class="status"><span class="dot"></span>Live</span></div>
+                    <h3>KeySprint</h3>
+                    <p>A typing speed test for checking how fast you type and keeping an eye on your pace over time.</p>
+                    <dl class="pcard-facts">
+                        <div><dt>Role</dt><dd>Design + full stack</dd></div>
+                        <div><dt>Year</dt><dd>2026</dd></div>
+                    </dl>
+                    <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+                    <div class="pcard-links">
+                        <a class="project-link" href="#" target="_blank" rel="noopener noreferrer" hidden>Live site <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                        <a class="project-link" href="#" target="_blank" rel="noopener noreferrer" hidden>Code <i class="fa-brands fa-github" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="pcard pcard-flip reveal">
+                <div class="photo-slot pcard-shot">
+                    <img class="slot-img" src="images/projects/stackup.png" alt="StackUp screenshot" loading="lazy" decoding="async">
+                    <div class="slot-empty"><i class="fa-solid fa-layer-group" aria-hidden="true"></i><span>StackUp</span></div>
+                    <span class="pcard-no" aria-hidden="true">02</span>
+                </div>
+                <div class="pcard-body">
+                    <div class="pcard-meta"><span>Productivity</span><span class="status status-wip"><span class="dot"></span>In progress</span></div>
+                    <h3>StackUp</h3>
+                    <p>A place to write down goals, track progress and actually work towards them, one stacked brick at a time.</p>
+                    <dl class="pcard-facts">
+                        <div><dt>Role</dt><dd>Design + full stack</dd></div>
+                        <div><dt>Year</dt><dd>2026</dd></div>
+                    </dl>
+                    <ul class="tags"><li>Goals</li><li>Habits</li><li>Progress tracking</li></ul>
+                    <div class="pcard-links">
+                        <a class="project-link" href="#" target="_blank" rel="noopener noreferrer" hidden>Live site <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                        <a class="project-link" href="#" target="_blank" rel="noopener noreferrer" hidden>Code <i class="fa-brands fa-github" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+            </article>
+
+            <a class="project-more reveal" href="https://github.com/monikaavermaa" target="_blank" rel="noopener noreferrer">
+                <i class="fa-brands fa-github" aria-hidden="true"></i>
+                <div>
+                    <h3>More in progress</h3>
+                    <p>Other ideas are taking shape. Follow along on GitHub.</p>
+                </div>
+                <span class="project-link">github.com/monikaavermaa <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- ============ DESIGN PORTFOLIO ============
+     DESIGNS: put your images in images/designs/ with these names
+     (they appear automatically, click any card to see it full size):
+       designfinity.jpg   fest-1.jpg   fest-2.jpg   sih.jpg
+       farewell.jpg       school-event.jpg
+     Any size works. To add more, copy one <li class="dcard"> and change
+     data-cat (fest / college / school), the file name and the text. -->
+<section class="section designs" id="designs">
+    <div class="container">
+        <header class="section-head head-row">
+            <div>
+                <p class="eyebrow">Design portfolio(in progress, this is just a glipmse)</p>
+                <h2>Posters, pages &amp; <em>pixels</em></h2>
+            </div>
+            <p class="head-side">The creative side. Fest identities, event posters and everything in between.</p>
+        </header>
+
+        <div class="design-stats reveal">
+            <div><b>1st</b><span>Designfinity 2026</span></div>
+            <div><b>Head</b><span>Design, first college fest</span></div>
+            <div><b>SIH</b><span>Prelims creatives at SKIT</span></div>
+            <div><b>School</b><span>Farewell &amp; events</span></div>
+        </div>
+
+        <div class="design-filter" role="group" aria-label="Filter designs">
+            <button type="button" class="is-on" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" data-filter="fest" aria-pressed="false">Fest</button>
+            <button type="button" data-filter="college" aria-pressed="false">College</button>
+            <button type="button" data-filter="school" aria-pressed="false">School</button>
+        </div>
+
+        <ul class="design-grid" id="design-grid">
+            <li class="dcard dcard-feature reveal" data-cat="fest">
+                <button type="button" class="dcard-btn" aria-label="Open Designfinity 2026 design">
+                    <span class="photo-slot dcard-shot">
+                        <img class="slot-img" src="images/designs/designfinity.jpeg" alt="Winning design, Designfinity 2026" loading="lazy" decoding="async">
+                        <span class="slot-empty"><i class="fa-solid fa-trophy" aria-hidden="true"></i><span>designfinity.jpg</span></span>
+                    </span>
+                    <span class="ribbon"><i class="fa-solid fa-trophy" aria-hidden="true"></i> 1st position</span>
+                    <span class="dcard-info">
+                        <span class="dcard-tag">Feb 2026 · College fest</span>
+                        <span class="dcard-title">Designfinity</span>
+                        <span class="dcard-desc">Secured first position in the Designfinity design competition at our college fest.</span>
+                    </span>
+                </button>
+            </li>
+            <li class="dcard reveal" data-cat="fest">
+                <button type="button" class="dcard-btn" aria-label="Open first college fest design">
+                    <span class="photo-slot dcard-shot">
+                        <img class="slot-img" src="images/designs/fest-4.png" alt="Design for the first college tech-fest" loading="lazy" decoding="async">
+                        <span class="slot-empty"><i class="fa-solid fa-star" aria-hidden="true"></i><span>fest-4.jpg</span></span>
+                    </span>
+                    <span class="dcard-info">
+                        <span class="dcard-tag">Design Head</span>
+                        <span class="dcard-title">First college fest</span>
+                        <span class="dcard-desc">Led design for our college's first ever fest.</span>
+                    </span>
+                </button>
+            </li>
+            <li class="dcard reveal" data-cat="fest">
+                <button type="button" class="dcard-btn" aria-label="Open fest poster">
+                    <span class="photo-slot dcard-shot">
+                        <img class="slot-img" src="images/designs/fest-2.jpeg" alt="Fest poster" loading="lazy" decoding="async">
+                        <span class="slot-empty"><i class="fa-solid fa-bullhorn" aria-hidden="true"></i><span>fest-2.jpg</span></span>
+                    </span>
+                    <span class="dcard-info">
+                        <span class="dcard-tag">Design Head</span>
+                        <span class="dcard-title">Fest posters</span>
+                        <span class="dcard-desc">Event posters and social creatives.</span>
+                    </span>
+                    
+                </button>
+            </li>
+            <li class="dcard reveal" data-cat="college">
+                <button type="button" class="dcard-btn" aria-label="Open Smart India Hackathon prelims design">
+                    <span class="photo-slot dcard-shot">
+                        <img class="slot-img" src="images/designs/sih.jpeg" alt="Smart India Hackathon prelims design" loading="lazy" decoding="async">
+                        <span class="slot-empty"><i class="fa-solid fa-lightbulb" aria-hidden="true"></i><span>sih.jpg</span></span>
+                    </span>
+                    <span class="dcard-info">
+                        <span class="dcard-tag">College</span>
+                        <span class="dcard-title">SIH prelims</span>
+                        <span class="dcard-desc">Designs for the Smart India Hackathon internal round at SKIT.</span>
+                    </span>
+                </button>
+            </li>
+            <li class="dcard reveal" data-cat="school">
+                <button type="button" class="dcard-btn" aria-label="Open school farewell design">
+                    <span class="photo-slot dcard-shot">
+                        <img class="slot-img" src="images/designs/farewell.png" alt="School farewell design" loading="lazy" decoding="async">
+                        <span class="slot-empty"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i><span>farewell.jpg</span></span>
+                    </span>
+                    <span class="dcard-info">
+                        <span class="dcard-tag">School</span>
+                        <span class="dcard-title">Farewell</span>
+                        <span class="dcard-desc">Invites and creatives for the school farewell.</span>
+                    </span>
+                </button>
+            </li>
+            <li class="dcard reveal" data-cat="school">
+                <button type="button" class="dcard-btn" aria-label="Open school event design">
+                    <span class="photo-slot dcard-shot">
+                        <img class="slot-img" src="images/designs/school-event.png" alt="School event design" loading="lazy" decoding="async">
+                        <span class="slot-empty"><i class="fa-solid fa-palette" aria-hidden="true"></i><span>school-event.jpg</span></span>
+                    </span>
+                    <span class="dcard-info">
+                        <span class="dcard-tag">School</span>
+                        <span class="dcard-title">School events</span>
+                        <span class="dcard-desc">Posters for annual day, competitions and more.</span>
+                    </span>
+                </button>
+            </li>
+        </ul>
+    </div>
+</section>
+
+<!-- ============ PHOTOGRAPHY (3D carousel) ============
+     HOW TO ADD PHOTOS:
+       1. Put your photos in the folder images/photography/
+       2. Name them 01.jpg, 02.jpg, 03.jpg ... (same names as below)
+       3. Portrait photos look best (about 900x1200, 3:4)
+       4. Change the caption: edit data-title / data-place AND the <b> / <span> under each photo
+     To add more: copy one <li class="ph"> block, change the number in the file name.
+     To remove one: delete its <li class="ph"> block. -->
+<section class="section photo-sec" id="photography">
+    <div class="cf-bg" aria-hidden="true"><img id="cf-bg-img" alt=""></div>
+    <div class="container">
+        <header class="section-head head-row">
+            <div>
+                <p class="eyebrow">Photography</p>
+                <h2>Through my <em>lens</em></h2>
+            </div>
+            <p class="head-side">When I'm not coding or designing, I'm usually chasing light with a camera.</p>
+        </header>
+
+        <div class="cf" id="cf" aria-roledescription="carousel" aria-label="Photography">
+            <ul class="cf-track" id="cf-track">
+            <li class="ph" data-title="Golden hour" data-place="Jaipur">
+                <div class="photo-slot ph-shot">
+                    <img class="slot-img" src="images/photography/01.png" alt="Golden hour" loading="lazy" decoding="async">
+                    <div class="slot-empty"><i class="fa-solid fa-camera" aria-hidden="true"></i><span>01.jpg</span></div>
+                </div>
+                <div class="ph-cap"><b>Golden hour</b><span>Two hearts, one horizon</span></div>
+            </li>
+            <li class="ph" data-title="Street stories" data-place="Old city">
+                <div class="photo-slot ph-shot">
+                    <img class="slot-img" src="images/photography/02.png" alt="Street stories" loading="lazy" decoding="async">
+                    <div class="slot-empty"><i class="fa-solid fa-camera" aria-hidden="true"></i><span>02.jpg</span></div>
+                </div>
+                <div class="ph-cap"><b>Feline Fury</b><span>Attitude in whiskers</span></div>
+            </li>
+           
+            
+            
+             <li class="ph" data-title="Street stories" data-place="Old city">
+                <div class="photo-slot ph-shot">
+                    <img class="slot-img" src="images/photography/03.jpeg" alt="Street stories" loading="lazy" decoding="async">
+                    <div class="slot-empty"><i class="fa-solid fa-camera" aria-hidden="true"></i><span>02.jpg</span></div>
+                </div>
+                <div class="ph-cap"><b>Azure Freedom</b><span>Where the sky meets serenity</span></div>
+            </li>
+             <li class="ph" data-title="Street stories" data-place="Old city">
+                <div class="photo-slot ph-shot">
+                    <img class="slot-img" src="images/photography/04.jpeg" alt="Street stories" loading="lazy" decoding="async">
+                    <div class="slot-empty"><i class="fa-solid fa-camera" aria-hidden="true"></i><span>02.jpg</span></div>
+                </div>
+                <div class="ph-cap"><b>Blooming Dreams</b><span>Beauty in every bloom</span></div>
+            </li>
+            <li class="ph" data-title="Quiet corners" data-place="Campus">
+                <div class="photo-slot ph-shot">
+                    <img class="slot-img" src="images/photography/05.jpeg" alt="Quiet corners" loading="lazy" decoding="async">
+                    <div class="slot-empty"><i class="fa-solid fa-camera" aria-hidden="true"></i><span>03.jpg</span></div>
+                </div>
+                <div class="ph-cap"><b>Quiet corners</b><span>Where time stands still</span></div>
+            </li>
+            <li class="ph" data-title="Skyline" data-place="Somewhere new">
+                <div class="photo-slot ph-shot">
+                    <img class="slot-img" src="images/photography/06.jpeg" alt="Skyline" loading="lazy" decoding="async">
+                    <div class="slot-empty"><i class="fa-solid fa-camera" aria-hidden="true"></i><span>04.jpg</span></div>
+                </div>
+                <div class="ph-cap"><b>Burning Tales</b><span>stories in flames</span></div>
+            </li>
+            <li class="ph" data-title="Little details" data-place="Close up">
+                <div class="photo-slot ph-shot">
+                    <img class="slot-img" src="images/photography/07.jpeg" alt="Little details" loading="lazy" decoding="async">
+                    <div class="slot-empty"><i class="fa-solid fa-camera" aria-hidden="true"></i><span>05.jpg</span></div>
+                </div>
+                <div class="ph-cap"><b>Royal Whispers</b><span>echoes of elegance</span></div>
+            </li>
+            <li class="ph" data-title="On the road" data-place="Travel diary">
+                <div class="photo-slot ph-shot">
+                    <img class="slot-img" src="images/photography/08.jpeg" alt="On the road" loading="lazy" decoding="async">
+                    <div class="slot-empty"><i class="fa-solid fa-camera" aria-hidden="true"></i><span>06.jpg</span></div>
+                </div>
+                <div class="ph-cap"><b>Silent Escape</b><span>where silence speakes</span></div>
+            </li>
+            <li class="ph" data-title="Night lights" data-place="City">
+                <div class="photo-slot ph-shot">
+                    <img class="slot-img" src="images/photography/09.jpeg" alt="Night lights" loading="lazy" decoding="async">
+                    <div class="slot-empty"><i class="fa-solid fa-camera" aria-hidden="true"></i><span>07.jpg</span></div>
+                </div>
+                <div class="ph-cap"><b>Hidden Haven</b><span>Whispers of the wild.</span></div>
+            </li>
+            </ul>
+        </div>
+
+        <div class="cf-bar">
+            <div class="cf-btns">
+                <button type="button" id="cf-prev" aria-label="Previous photo"><i class="fa-solid fa-backward-step" aria-hidden="true"></i></button>
+                <button type="button" id="cf-play" aria-label="Pause slideshow"><i class="fa-solid fa-pause" aria-hidden="true"></i></button>
+                <button type="button" id="cf-next" aria-label="Next photo"><i class="fa-solid fa-forward-step" aria-hidden="true"></i></button>
+            </div>
+            <div class="cf-now" aria-live="polite">
+                <span class="cf-thumb" id="cf-thumb"><i class="fa-solid fa-camera" aria-hidden="true"></i></span>
+                <div><b id="cf-title"></b><span id="cf-place"></span></div>
+            </div>
+            <div class="cf-progress"><span id="cf-count">1 / 7</span><i><b id="cf-bar-fill"></b></i></div>
+        </div>
+    </div>
+</section>
+
+<!-- Full-size viewer for the design cards -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Design preview" hidden>
+    <button type="button" class="lb-close" id="lb-close" aria-label="Close"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+    <button type="button" class="lb-nav lb-prev" id="lb-prev" aria-label="Previous design"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i></button>
+    <figure class="lb-figure">
+        <img id="lb-img" alt="">
+        <figcaption><b id="lb-title"></b><span id="lb-desc"></span></figcaption>
+    </figure>
+    <button type="button" class="lb-nav lb-next" id="lb-next" aria-label="Next design"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+</div>
+
+<!-- ============ CONTACT ============ -->
+<section class="section" id="contact">
+    <div class="container contact-grid">
+        <div class="contact-copy">
+            <p class="eyebrow">Contact</p>
+            <h2>Say hello.</h2>
+            <p>Got a project, a collab idea, or just want to talk tech or design? I'd like to hear about it.</p>
+            <ul class="contact-links">
+                <li><a href="https://www.linkedin.com/in/monika-verma-5174b7407" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>LinkedIn<i class="fa-solid fa-arrow-up-right-from-square arrow" aria-hidden="true"></i></a></li>
+                <li><a href="https://github.com/monikaavermaa" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub<i class="fa-solid fa-arrow-up-right-from-square arrow" aria-hidden="true"></i></a></li>
+                <li><a href="https://www.instagram.com/moniieekaa/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram" aria-hidden="true"></i>Instagram<i class="fa-solid fa-arrow-up-right-from-square arrow" aria-hidden="true"></i></a></li>
+            </ul>
+        </div>
+
+        <!-- The form opens the visitor's email app. It stays hidden until
+             CONTACT_EMAIL is set at the top of script.js. -->
+        <form class="contact-form" id="contact-form" novalidate hidden>
+            <label for="contact-name">Name</label>
+            <input id="contact-name" name="name" type="text" autocomplete="name" maxlength="80" required>
+            <label for="contact-email">Email</label>
+            <input id="contact-email" name="email" type="email" autocomplete="email" maxlength="120" required>
+            <label for="contact-message">Message</label>
+            <textarea id="contact-message" name="message" rows="5" maxlength="1500" required></textarea>
+            <button type="submit" class="btn btn-solid">Write email <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+    </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+    <div class="container footer-row">
+        <p>© <span id="year">2026</span> Monika Verma</p>
+        <a href="#home" class="to-top">Back to top <i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a>
+    </div>
+</footer>
+</body>
+</html>
