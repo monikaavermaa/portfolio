@@ -8,9 +8,9 @@ live link : https://monikavermaa.netlify.app/
 
 My personal portfolio website. I'm a B.Tech CSE student at SKIT Jaipur who codes, designs and takes photos.
 
-**Live site:** _add your link here_
+**Live site:** https://monikavermaa.netlify.app/
 
-![Preview](images/preview.png)
+
 
 ---
 
