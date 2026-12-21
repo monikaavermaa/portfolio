@@ -1,11 +1,6 @@
 # Monika Verma — portfolio
 
 
-
-
-
-# Monika Verma · Portfolio
-
 My personal portfolio website. I'm a B.Tech CSE student at SKIT Jaipur who codes, designs and takes photos.
 
 **Live site:** https://monikavermaa.netlify.app/
